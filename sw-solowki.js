@@ -1,4 +1,4 @@
-const CACHE_NAME = 'najlepsze-polskie-solowki-v4';
+const CACHE_NAME = 'najlepsze-polskie-solowki-v4-contact-receipt-v1';
 const APP_SHELL = [
   './',
   './manifest-solowki.webmanifest',
